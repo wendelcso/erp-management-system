@@ -1,0 +1,27 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+bin/
+coverage/
+.vite/
+*.tsbuildinfo
+*.log
+
+# Compiled binaries & caches
+*.o
+*.exe
+*.out
+__pycache__/
+*.py[cod]
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
